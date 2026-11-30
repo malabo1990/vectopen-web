@@ -26,4 +26,4 @@ Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres in
 - **[Pincel](tools/brush.md) a relleno vectorial**, esquemas de atajos (Affinity, Illustrator, Inkscape) y relleno/trazo en el selector de color de Smart.
 - Interfaz más limpia y coherente: nueva ventana de **Configuración** con categorías y buscador, paneles de herramienta unificados y Pro más ordenado.
 
-Notas completas en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.5-beta)**.
+Lee la historia completa con capturas en el [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-11-vectopen-0-2-5-beta), o las notas en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.5-beta)**.

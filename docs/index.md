@@ -26,4 +26,4 @@ This is the **user manual**: how to install Vectopen, how the three interfaces a
 - **[Brush](tools/brush.md) to vector fill**, shortcut schemes (Affinity, Illustrator, Inkscape), fill/stroke in the Smart colour picker.
 - A cleaner, consistent interface: new **Settings** window with categories and search, unified tool panels, tidier Pro layout.
 
-Full release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.5-beta)**.
+Read the full story with screenshots on the [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-11-vectopen-0-2-5-beta), or the release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.5-beta)**.

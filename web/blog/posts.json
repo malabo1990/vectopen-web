@@ -1,5 +1,20 @@
 [
   {
+    "slug": "2026-11-vectopen-0-2-5-beta",
+    "title": "Vectopen 0.2.5-beta: 500,000-shape SVGs in seconds, patterns, live shape effects, printing and a cleaner interface",
+    "date": "2026-11-30",
+    "summary": "61 changes since 0.2.4: a 500,000-shape SVG opens in 5.6 s instead of 71 s, with a tenth of the memory; non-destructive patterns; 17 live shape effects; printing with a real preview; knife, scissors and vector eraser; shortcut schemes for Affinity, Illustrator and Inkscape; a new Settings window; and the app no longer burns CPU while idle.",
+    "tags": [
+      "release",
+      "performance",
+      "patterns",
+      "effects",
+      "print",
+      "interface"
+    ],
+    "draft": false
+  },
+  {
     "slug": "2026-11-vectopen-0-2-4-beta",
     "title": "Vectopen 0.2.4-beta: 2D lighting, blends, real tables, layout containers and the fastest editor yet",
     "date": "2026-11-23",
