@@ -4,7 +4,7 @@
 
 Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres interfaces, qué hace cada herramienta y panel, y cómo guardar, exportar y automatizar tu trabajo.
 
-!!! info "Versión actual: 0.2.4-beta"
+!!! info "Versión actual: 0.2.5-beta"
     Es una **beta**: casi todo funciona, algunas cosas todavía no, y encontrarás fallos. Cada página dice claramente cuando algo está incompleto. Si algo falla, cuéntalo en **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** o abre un issue en **[GitHub](https://github.com/malabo1990/-Vectopen/issues)**.
 
 ## Por dónde empezar
@@ -16,14 +16,14 @@ Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres in
 - **Automatizar:** [Scripts y complementos](automation/scripts-addons.md) · [Servidor MCP (IA)](integrations/mcp-server.md)
 - **Archivos:** [Formato de proyecto](files/project-format.md) · [Exportar e importar](files/export-import.md)
 
-## Novedades de la 0.2.4-beta
+## Novedades de la 0.2.5-beta
 
-- **[Iluminación 2D](objects/lighting.md)** con sombras en tiempo real (puntual, foco, sol y ambiente).
-- **[Fusión (Blend)](objects/blend.md)** entre dos o más objetos, también con degradados y a lo largo de una guía.
-- **[Tablas de verdad](objects/layout.md#tablas)** con su panel, **contenedores** flex y grid, **componentes** vinculados y **páginas maestras**.
-- **[Esquinas avanzadas](tools/shapes.md#esquinas-avanzadas)** y **[Convertir en trazado Bézier](tools/shapes.md#convertir-en-trazado-bezier)**.
-- **Grosor con Mayús + arrastrar** en vivo, en el pincel y sobre formas y trazados.
-- **[Vectorizar](objects/vectorize.md)** también en Windows y en Mac con Apple Silicon; **[instalador de Windows](getting-started/installation.md#windows-10-11-64-bits)** y actualización automática.
-- Clic y soltar sobre figuras más rápidos que nunca.
+- **SVG enormes**: un SVG de 500 000 figuras está listo en unos 5,6 s; las figuras sencillas se dibujan en bloques y la app ya no redibuja en reposo.
+- **Patrones no destructivos**: geométricos, decorativos, texturas y materiales compartidos entre objetos, y los tuyos desde una selección o una imagen. Se abren con el botón **Patrones** de la barra de arriba.
+- **Efectos de forma en vivo** en el panel **[Efectos](objects/effects-filters-shaders.md)**: desplazar, redondear esquinas, espejo, repetición radial y en cuadrícula, aspereza, zigzag, torcer, arco, onda… en figuras, trazos de pincel, textos y grupos.
+- **Imprimir (Ctrl+P)** con vista previa real de la hoja, mosaico para carteles, marcas de corte y sangrado, o guardar como PDF.
+- **Edición de trazados**: cuchillo, tijeras y borrador vectorial; acciones de nodos (unir, dividir, simplificar).
+- **[Pincel](tools/brush.md) a relleno vectorial**, esquemas de atajos (Affinity, Illustrator, Inkscape) y relleno/trazo en el selector de color de Smart.
+- Interfaz más limpia y coherente: nueva ventana de **Configuración** con categorías y buscador, paneles de herramienta unificados y Pro más ordenado.
 
-Lee la historia completa en el [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-11-vectopen-0-2-4-beta).
+Notas completas en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.5-beta)**.

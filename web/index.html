@@ -133,6 +133,21 @@ h1.hero-h em{font-style:normal;background:var(--accent);color:var(--paper);paddi
 .dl.you .you-tag{display:inline-block}
 .dl .more{font-size:12px;color:var(--ink-3);text-align:center}
 .dl .more a{margin-top:0;font-size:12px;display:inline}
+/* ---------- lista de versiones ---------- */
+.vers{margin-top:26px;border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--surface)}
+.vers h4{margin:0 0 4px;font-size:15px}
+.vers .vers-lead{margin:0 0 12px;font-size:12.5px;color:var(--ink-3)}
+.vers-list{list-style:none;margin:0;padding:0}
+.vers-list li{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}
+.vers-list li:first-child{border-top:0}
+.vers-list .tag{font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--ink);min-width:118px}
+.vers-list .date{font-size:12.5px;color:var(--ink-3);min-width:88px;font-family:"IBM Plex Mono",monospace}
+.vers-list .latest{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-deep);background:var(--accent-wash);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.vers-list .files{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.vers-list .files a{font-size:12px;font-family:"IBM Plex Mono",monospace;color:var(--accent-deep);border:1px solid var(--line-2);border-radius:7px;padding:3px 8px;background:var(--bg)}
+.vers-list .files a:hover{border-color:var(--accent)}
+.vers-list .notes{font-size:12.5px;font-weight:600;color:var(--accent-deep)}
+@media (max-width:700px){.vers-list .files{margin-left:0;width:100%}}
 @media (max-width:820px){.dl-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:440px){.dl-grid{grid-template-columns:1fr}}
 
@@ -222,7 +237,7 @@ h1.hero-h em{font-style:normal;background:var(--accent);color:var(--paper);paddi
 .foot-links a{display:inline-flex;align-items:center}
 .cta-row .btn .sico{width:17px;height:17px}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Vectopen", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11, macOS 10.13+, Linux, Android", "softwareVersion": "0.2.4-beta", "license": "https://opensource.org/licenses/MIT", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://malabo1990.github.io/vectopen-web/", "downloadUrl": "https://github.com/malabo1990/-Vectopen/releases", "codeRepository": "https://github.com/malabo1990/-Vectopen", "softwareHelp": "https://malabo1990.github.io/vectopen-web/docs/", "description": "Free, open-source vector graphics editor built with Godot.", "featureList": ["Bézier paths and node editing", "Multiple artboards and large documents (.vtp)", "Professional layers with thumbnails and clipping masks", "Fill and stroke gradients", "Effects, image filters and a live shader editor", "GDScript scripting and add-ons", "MCP server for AI agents", "Image vectorizing (VTracer): Bézier, polygon or pixel output", "AI background removal (U²-Net), offline", "AI ×4 upscaling (Real-ESRGAN), offline", "Export to SVG, PDF, EPS, PNG, JPEG, WEBP", "Three interfaces: Smart, Modern and Pro", "10 interface languages"], "author": {"@type": "Person", "name": "Casimiro Ondo Obiang", "alternateName": "Malabo1990", "url": "https://github.com/malabo1990", "sameAs": ["https://x.com/malabo_6"]}, "creator": {"@type": "Person", "name": "Casimiro Ondo Obiang", "alternateName": "Malabo1990", "url": "https://github.com/malabo1990"}, "copyrightHolder": {"@type": "Person", "name": "Casimiro Ondo Obiang", "alternateName": "Malabo1990", "url": "https://github.com/malabo1990"}, "copyrightYear": "2025", "dateCreated": "2025-05-19", "datePublished": "2026-10-28", "dateModified": "2026-11-23", "sameAs": ["https://github.com/malabo1990/-Vectopen", "https://www.reddit.com/r/Vectopen_editor/", "https://t.me/vectopen"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Vectopen", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11, macOS 10.13+, Linux, Android", "softwareVersion": "0.2.5-beta", "license": "https://opensource.org/licenses/MIT", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://malabo1990.github.io/vectopen-web/", "downloadUrl": "https://github.com/malabo1990/-Vectopen/releases", "codeRepository": "https://github.com/malabo1990/-Vectopen", "softwareHelp": "https://malabo1990.github.io/vectopen-web/docs/", "description": "Free, open-source vector graphics editor built with Godot.", "featureList": ["Bézier paths and node editing", "Multiple artboards and large documents (.vtp)", "Professional layers with thumbnails and clipping masks", "Fill and stroke gradients", "Effects, image filters and a live shader editor", "GDScript scripting and add-ons", "MCP server for AI agents", "Image vectorizing (VTracer): Bézier, polygon or pixel output", "AI background removal (U²-Net), offline", "AI ×4 upscaling (Real-ESRGAN), offline", "Export to SVG, PDF, EPS, PNG, JPEG, WEBP", "Three interfaces: Smart, Modern and Pro", "10 interface languages"], "author": {"@type": "Person", "name": "Casimiro Ondo Obiang", "alternateName": "Malabo1990", "url": "https://github.com/malabo1990", "sameAs": ["https://x.com/malabo_6"]}, "creator": {"@type": "Person", "name": "Casimiro Ondo Obiang", "alternateName": "Malabo1990", "url": "https://github.com/malabo1990"}, "copyrightHolder": {"@type": "Person", "name": "Casimiro Ondo Obiang", "alternateName": "Malabo1990", "url": "https://github.com/malabo1990"}, "copyrightYear": "2025", "dateCreated": "2025-05-19", "datePublished": "2026-10-28", "dateModified": "2026-11-30", "sameAs": ["https://github.com/malabo1990/-Vectopen", "https://www.reddit.com/r/Vectopen_editor/", "https://t.me/vectopen"]}</script>
 </head>
 <body>
 
@@ -258,7 +273,7 @@ h1.hero-h em{font-style:normal;background:var(--accent);color:var(--paper);paddi
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="tag"><span class="dot"></span> <b data-dl-version>v0.2.4-beta</b> &nbsp;&middot;&nbsp; Godot&nbsp;4.7 &nbsp;&middot;&nbsp; MIT</span>
+      <span class="tag"><span class="dot"></span> <b data-dl-version>v0.2.5-beta</b> &nbsp;&middot;&nbsp; Godot&nbsp;4.7 &nbsp;&middot;&nbsp; MIT</span>
       <h1 class="hero-h" data-i18n="hero.title">The vector editor<br>that's <em>actually</em> open.</h1>
       <p class="sub" data-i18n="hero.sub">Bezier paths, multiple artboards, professional layers, gradients on fill and stroke, effects and scripting &mdash; with three interfaces to choose from. Built on Godot: light, fast and free.</p>
       <div class="cta-row">
@@ -429,15 +444,15 @@ h1.hero-h em{font-style:normal;background:var(--accent);color:var(--paper);paddi
       <div class="sec-eyebrow" data-i18n="dl.eyebrow">Get it</div>
       <h2 class="sec-h" data-i18n="dl.h">Free, forever. Every platform.</h2>
       <p class="sec-lead" data-i18n="dl.lead">Grab a build from GitHub Releases, or run it from source with Godot 4.7 &mdash; no build tools, no .NET, pure GDScript.</p>
-      <div class="dl-ver"><span class="pill" data-i18n="dl.alpha">Beta</span> <b data-dl-version>v0.2.4-beta</b> <a href="https://github.com/malabo1990/-Vectopen/releases" target="_blank" rel="noopener" data-i18n="dl.allreleases">All releases &rarr;</a></div>
+      <div class="dl-ver"><span class="pill" data-i18n="dl.alpha">Beta</span> <b data-dl-version>v0.2.5-beta</b> <a href="https://github.com/malabo1990/-Vectopen/releases" target="_blank" rel="noopener" data-i18n="dl.allreleases">All releases &rarr;</a></div>
       <div class="dl-grid">
         <div class="dl" data-os="windows">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.5-1v7.3H3V5.5zm0 13l7.5 1v-7.2H3v6.2zm8.5 1.1L21 21v-8.6h-9.5v7.2zM11.5 4.4L21 3v8.6h-9.5V4.4z"/></svg>
           <span class="you-tag" data-i18n="dl.you">Your system</span>
           <h4>Windows</h4><span class="st">10 / 11 &middot; x64</span>
           <div class="btns">
-            <a class="dlb" data-asset="windows-x64-setup.exe" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-windows-x64-setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span data-i18n="dl.get">Download</span>&nbsp;.exe</a>
-            <span class="more"><a data-asset="windows-x64.zip" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-windows-x64.zip">.zip</a></span>
+            <a class="dlb" data-asset="windows-x64-setup.exe" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-windows-x64-setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span data-i18n="dl.get">Download</span>&nbsp;.exe</a>
+            <span class="more"><a data-asset="windows-x64.zip" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-windows-x64.zip">.zip</a></span>
           </div>
         </div>
         <div class="dl" data-os="mac">
@@ -445,8 +460,8 @@ h1.hero-h em{font-style:normal;background:var(--accent);color:var(--paper);paddi
           <span class="you-tag" data-i18n="dl.you">Your system</span>
           <h4>macOS</h4><span class="st">10.13+ &middot; Intel &amp; Apple&nbsp;Silicon</span>
           <div class="btns">
-            <a class="dlb" data-asset="macos-universal.dmg" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-macos-universal.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span data-i18n="dl.get">Download</span>&nbsp;.dmg</a>
-            <span class="more"><a data-asset="macos-universal.zip" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-macos-universal.zip">.zip</a></span>
+            <a class="dlb" data-asset="macos-universal.dmg" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-macos-universal.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span data-i18n="dl.get">Download</span>&nbsp;.dmg</a>
+            <span class="more"><a data-asset="macos-universal.zip" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-macos-universal.zip">.zip</a></span>
           </div>
         </div>
         <div class="dl" data-os="linux">
@@ -455,10 +470,10 @@ h1.hero-h em{font-style:normal;background:var(--accent);color:var(--paper);paddi
           <h4>Linux</h4><span class="st">x64</span>
           <div class="btns">
             <div class="row">
-              <a class="dlb" data-asset="_amd64.deb" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/vectopen_0.2.4.beta-1_amd64.deb" title="Debian / Ubuntu / Mint">.deb</a>
-              <a class="dlb" data-asset=".x86_64.rpm" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/vectopen-0.2.4-1.beta.x86_64.rpm" title="Fedora / openSUSE">.rpm</a>
+              <a class="dlb" data-asset="_amd64.deb" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/vectopen_0.2.5.beta-1_amd64.deb" title="Debian / Ubuntu / Mint">.deb</a>
+              <a class="dlb" data-asset=".x86_64.rpm" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/vectopen-0.2.5-0.1.beta.x86_64.rpm" title="Fedora / openSUSE">.rpm</a>
             </div>
-            <a class="dlb alt" data-asset="linux-x86_64.tar.gz" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-linux-x86_64.tar.gz">.tar.gz &middot; <span data-i18n="dl.portable">portable</span></a>
+            <a class="dlb alt" data-asset="linux-x86_64.tar.gz" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-linux-x86_64.tar.gz">.tar.gz &middot; <span data-i18n="dl.portable">portable</span></a>
           </div>
         </div>
         <div class="dl" data-os="android">
@@ -466,7 +481,7 @@ h1.hero-h em{font-style:normal;background:var(--accent);color:var(--paper);paddi
           <span class="you-tag" data-i18n="dl.you">Your system</span>
           <h4>Android</h4><span class="st" data-i18n="dl.android.st">Experimental preview</span>
           <div class="btns">
-            <a class="dlb" data-asset="android.apk" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-android.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span data-i18n="dl.get">Download</span>&nbsp;.apk</a>
+            <a class="dlb" data-asset="android.apk" href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-android.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span data-i18n="dl.get">Download</span>&nbsp;.apk</a>
           </div>
         </div>
         <div class="dl" data-os="web">
@@ -483,6 +498,17 @@ h1.hero-h em{font-style:normal;background:var(--accent);color:var(--paper);paddi
         <div class="cli-row"><span class="cli-os">Linux &middot; macOS</span><code>curl -fsSL https://malabo1990.github.io/vectopen-web/install.sh | sh</code><button class="cli-copy" type="button" data-i18n="dl.cli.copy">Copy</button></div>
         <div class="cli-row"><span class="cli-os">Windows &middot; PowerShell</span><code>irm https://malabo1990.github.io/vectopen-web/install.ps1 | iex</code><button class="cli-copy" type="button" data-i18n="dl.cli.copy">Copy</button></div>
         <p class="cli-note" data-i18n="dl.cli.note">They download the latest release from GitHub and check its SHA-256. On Linux they use dnf or apt when available; add <code>-s -- --portable</code> after <code>sh</code> to install into ~/.local without sudo.</p>
+      </div>
+      <div class="vers" id="versions">
+        <h4 data-i18n="dl.vers.h">All versions</h4>
+        <p class="vers-lead" data-i18n="dl.vers.lead">Every release with its date, notes and files. Older versions stay available.</p>
+        <ul class="vers-list" data-vers-list>
+          <li><span class="tag">v0.2.5-beta</span><span class="date">2026-11-30</span> <span class="latest" data-i18n="dl.vers.latest">Latest</span><a class="notes" href="https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.5-beta" target="_blank" rel="noopener" data-i18n="dl.vers.notes">Release notes</a><span class="files"><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-windows-x64-setup.exe">exe</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-macos-universal.dmg">dmg</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/vectopen_0.2.5.beta-1_amd64.deb">deb</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/vectopen-0.2.5-0.1.beta.x86_64.rpm">rpm</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-linux-x86_64.tar.gz">tar.gz</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.5-beta/Vectopen-0.2.5-beta-android.apk">apk</a></span></li>
+          <li><span class="tag">v0.2.4-beta</span><span class="date">2026-11-23</span><a class="notes" href="https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.4-beta" target="_blank" rel="noopener" data-i18n="dl.vers.notes">Release notes</a><span class="files"><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-windows-x64-setup.exe">exe</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-macos-universal.dmg">dmg</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/vectopen_0.2.4.beta-1_amd64.deb">deb</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/vectopen-0.2.4-1.beta.x86_64.rpm">rpm</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-linux-x86_64.tar.gz">tar.gz</a><a href="https://github.com/malabo1990/-Vectopen/releases/download/v0.2.4-beta/Vectopen-0.2.4-beta-android.apk">apk</a></span></li>
+          <li><span class="tag">v0.2.3-beta</span><span class="date">2026-11-09</span><a class="notes" href="https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.3-beta" target="_blank" rel="noopener" data-i18n="dl.vers.notes">Release notes</a></li>
+          <li><span class="tag">v0.2.2-beta</span><span class="date">2026-11-03</span><a class="notes" href="https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.2-beta" target="_blank" rel="noopener" data-i18n="dl.vers.notes">Release notes</a></li>
+          <li><span class="tag">v0.2.0-alpha</span><span class="date">2026-10-28</span><a class="notes" href="https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.0-alpha" target="_blank" rel="noopener" data-i18n="dl.vers.notes">Release notes</a></li>
+        </ul>
       </div>
       <p class="dl-note" data-i18n="dl.alphanote">Beta build: not signed yet. Windows may show &ldquo;Windows protected your PC&rdquo; (More info &rarr; Run anyway); on macOS right-click the app &rarr; Open the first time. Android is an experimental preview: the interface is not designed for touch and tablets yet. Found a bug? Tell us on <a href="https://t.me/vectopen" target="_blank" rel="noopener">Telegram</a> or <a href="https://github.com/malabo1990/-Vectopen/issues" target="_blank" rel="noopener">GitHub</a>.</p>
       <p class="dl-note" data-i18n="dl.note">Prefer to run from source? Install <a href="https://godotengine.org/download/" target="_blank" rel="noopener">Godot 4.7</a> (GL Compatibility), clone the repo and open <code>project.godot</code>. The main scene is <code>scenes/canvas/canvas.tscn</code>.</p>
@@ -629,7 +655,7 @@ h1.hero-h em{font-style:normal;background:var(--accent);color:var(--paper);paddi
         <div class="stat"><span data-i18n="oss.engine">Engine</span><span>Godot 4.7</span></div>
         <div class="stat"><span data-i18n="oss.language">Language</span><span>GDScript + Rust</span></div>
         <div class="stat"><span data-i18n="oss.licence">Licence</span><span>MIT</span></div>
-        <div class="stat"><span data-i18n="oss.version">Version</span><span data-dl-version-plain>0.2.4-beta</span></div>
+        <div class="stat"><span data-i18n="oss.version">Version</span><span data-dl-version-plain>0.2.5-beta</span></div>
         <div class="stat"><span data-i18n="oss.tests">Tests</span><span>860+ &middot; gdUnit4</span></div>
         <div class="stat"><span data-i18n="oss.format">Format</span><span>.vtp</span></div>
       </div>

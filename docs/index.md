@@ -4,7 +4,7 @@
 
 This is the **user manual**: how to install Vectopen, how the three interfaces are laid out, what each tool and panel does, and how to save, export and automate your work.
 
-!!! info "Current version: 0.2.4-beta"
+!!! info "Current version: 0.2.5-beta"
     This is a **beta**: most things work, some don't yet, and you will find bugs. Each page says plainly when something is incomplete. If something breaks, please tell us on **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** or open an issue on **[GitHub](https://github.com/malabo1990/-Vectopen/issues)**.
 
 ## Where to start
@@ -16,14 +16,14 @@ This is the **user manual**: how to install Vectopen, how the three interfaces a
 - **Automating:** [Scripts & Add-ons](automation/scripts-addons.md) · [MCP Server (AI)](integrations/mcp-server.md)
 - **Files:** [Project Format](files/project-format.md) · [Export & Import](files/export-import.md)
 
-## What's new in 0.2.4-beta
+## What's new in 0.2.5-beta
 
-- **[2D lighting](objects/lighting.md)** with real-time shadows (point, spot, sun and ambient).
-- **[Blends](objects/blend.md)** between two or more objects, gradients too, optionally along a guide.
-- **[Real tables](objects/layout.md#tables)** with their own panel, flex and grid **containers**, linked **components** and **master pages**.
-- **[Advanced corners](tools/shapes.md#advanced-corners)** and **[Convert to Bézier path](tools/shapes.md#convert-to-bezier-path)**.
-- Live **Shift + drag stroke width** with the brush and over shapes and paths.
-- **[Vectorize](objects/vectorize.md)** now on Windows and Apple Silicon Macs too; a **[Windows installer](getting-started/installation.md#windows-10-11-64-bit)** and automatic updates.
-- Clicking and releasing shapes is faster than ever.
+- **Huge SVGs**: a 500,000-shape SVG is ready in about 5.6 s; simple shapes are drawn in batches, and the app no longer redraws while idle.
+- **Non-destructive patterns**: geometric, decorative, texture and material patterns shared across objects, plus your own from a selection or an image. Open them with the **Patterns** button in the top bar.
+- **Live shape effects** in the **[Effects](objects/effects-filters-shaders.md)** panel: offset, round corners, mirror, radial and grid repeat, roughen, zigzag, twist, arc, wave… on shapes, brush strokes, text and groups.
+- **Print (Ctrl+P)** with a real sheet preview, tiling for posters, crop marks and bleed, or save as PDF.
+- **Path editing**: knife, scissors and vector eraser; node actions (join, split, simplify).
+- **[Brush](tools/brush.md) to vector fill**, shortcut schemes (Affinity, Illustrator, Inkscape), fill/stroke in the Smart colour picker.
+- A cleaner, consistent interface: new **Settings** window with categories and search, unified tool panels, tidier Pro layout.
 
-Read the full story on the [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-11-vectopen-0-2-4-beta).
+Full release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.5-beta)**.
