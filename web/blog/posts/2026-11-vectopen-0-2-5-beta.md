@@ -178,6 +178,36 @@ More details:
 - Fixes: drags that sometimes skipped the undo history, flip then drag,
   Shift + click on nodes, Esc to deselect, safer file reading, and more.
 
+## Help wanted: iOS and macOS developers, and donations
+
+Vectopen is made by **a single person**, with no company behind it, no
+accounts, no telemetry and no paid edition. Two platforms need people who
+own the hardware:
+
+- **macOS developer**: the universal build (Intel and Apple Silicon) is
+  produced on Linux and has **not been confirmed on a real Mac yet**. I am
+  looking for someone with a Mac who can test it properly, help with
+  **signing and notarization** so macOS stops warning, and bring the AI
+  vectorizer to **Intel Macs** (ONNX Runtime experience is a plus).
+- **iOS / iPadOS developer**: someone with a Mac and **Xcode** who can
+  **export Vectopen for iPad and iPhone**, sign it and test it on real
+  devices. Godot already supports iOS; it needs hands to build, test and
+  adapt the interface to touch and Apple Pencil.
+
+If you can help, write to me on [Telegram](https://t.me/vectopen) or
+[Reddit](https://www.reddit.com/r/Vectopen_editor/), or open an issue on
+[GitHub](https://github.com/malabo1990/-Vectopen/issues).
+
+**Donations** let me spend more hours on Vectopen and get to all of this
+sooner (iPad, signed builds, CMYK, the web version…).
+
+**[Support on GitHub Sponsors &rarr;](https://github.com/sponsors/malabo1990)**
+&nbsp;(monthly or one-off)
+
+If you cannot donate, starring the
+[repository](https://github.com/malabo1990/-Vectopen), trying the beta and
+reporting what breaks also helps a lot.
+
 ## Known issues
 
 - **Windows**: the **Vectorize** tab needs Microsoft's *Visual C++

@@ -186,6 +186,36 @@ Más detalles:
   luego arrastrar, Mayús + clic en nodos, Esc para quitar la selección,
   lectura de archivos más segura y más.
 
+## Se buscan desarrolladores de iOS y macOS, y donaciones
+
+Vectopen lo hace **una sola persona**, sin empresa detrás, sin cuentas, sin
+telemetría y sin edición de pago. Hay dos plataformas que necesitan a gente
+con el equipo adecuado:
+
+- **Desarrollador de macOS**: la versión universal (Intel y Apple Silicon) se
+  compila en Linux y **todavía no se ha confirmado en un Mac real**. Busco a
+  alguien con un Mac que la pruebe a fondo, ayude con la **firma y la
+  notarización** para que macOS deje de avisar, y lleve el vectorizador con IA
+  a los **Mac con Intel** (si conoces ONNX Runtime, mejor).
+- **Desarrollador de iOS / iPadOS**: alguien con un Mac y **Xcode** que pueda
+  **exportar Vectopen para iPad y iPhone**, firmarlo y probarlo en
+  dispositivos reales. Godot ya admite iOS; faltan manos para compilar,
+  probar y adaptar la interfaz al tacto y al Apple Pencil.
+
+Si puedes ayudar, escríbeme en [Telegram](https://t.me/vectopen) o
+[Reddit](https://www.reddit.com/r/Vectopen_editor/), o abre una incidencia en
+[GitHub](https://github.com/malabo1990/-Vectopen/issues).
+
+Las **donaciones** me permiten dedicar más horas a Vectopen y llegar antes a
+todo esto (iPad, programas firmados, CMYK, la versión web…).
+
+**[Apoyar en GitHub Sponsors &rarr;](https://github.com/sponsors/malabo1990)**
+&nbsp;(mensual o una sola vez)
+
+Si no puedes donar, dar una estrella al
+[repositorio](https://github.com/malabo1990/-Vectopen), probar la beta y
+contar lo que falla también ayuda mucho.
+
 ## Pendiente conocido
 
 - **Windows**: la pestaña **Vectorizar** necesita el *Visual C++
