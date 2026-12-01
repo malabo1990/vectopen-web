@@ -32,3 +32,15 @@ Width, alignment (inside / centre / outside), line caps, dashes (dash and gap le
 ## Default colours
 
 The colours and stroke width used for new objects are set in **Preferences → Theme**.
+
+## Fill and stroke in the Smart colour picker
+
+Since 0.2.5 the Smart colour picker has **Fill / Stroke** swatches at the top, like Pro: click one and the colour you pick goes there; **⇄** swaps them.
+
+![Fill and Stroke swatches in the Smart colour picker](../assets/shots/025_relleno_trazo.webp)
+
+## Recolor artwork
+
+Right-click a selection ▸ **Recolor artwork…** lists every colour used in it (fills, strokes, gradients and text) with how many times it appears. Change them **one by one**, or shift all of them with **hue / saturation / lightness**, with a live preview. Applying is a single undo step.
+
+From a script: `api.artwork_colors(objects)` and `api.recolor(objects, {"#ff0000": Color.BLUE}, {"hue": 0.1})`.

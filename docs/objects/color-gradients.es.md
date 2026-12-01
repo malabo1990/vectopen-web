@@ -32,3 +32,15 @@ Grosor, alineación (dentro / centro / fuera), extremos de línea, discontinuo (
 ## Colores por defecto
 
 Los colores y el grosor de trazo de los objetos nuevos se ajustan en **Preferencias → Tema**.
+
+## Relleno y trazo en el selector de color de Smart
+
+Desde la 0.2.5 el selector de color de Smart tiene arriba las muestras **Relleno / Trazo**, como Pro: haz clic en una y el color que elijas va ahí; **⇄** las intercambia.
+
+![Muestras de Relleno y Trazo en el selector de color de Smart](../assets/shots/025_relleno_trazo.webp)
+
+## Recolorear ilustración
+
+Clic derecho sobre una selección ▸ **Recolorear ilustración…** muestra todos los colores que usa (rellenos, trazos, degradados y textos) y cuántas veces sale cada uno. Cámbialos **uno a uno**, o muévelos todos con **tono / saturación / luminosidad**, con vista previa. Aplicar es un solo paso de deshacer.
+
+Desde un script: `api.artwork_colors(objetos)` y `api.recolor(objetos, {"#ff0000": Color.BLUE}, {"hue": 0.1})`.

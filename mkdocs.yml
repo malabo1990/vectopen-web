@@ -57,6 +57,12 @@ plugins:
             Installation: Instalación
             Quick Start: Inicio rápido
             The Interface: La interfaz
+            Settings: Configuración
+            "Path Editing: Knife, Scissors & Eraser": "Edición de trazados: cuchillo, tijeras y borrador"
+            Shape Effects: Efectos de forma
+            Patterns: Patrones
+            Printing: Imprimir
+            Large Documents & Performance: Documentos grandes y rendimiento
             Tools: Herramientas
             Overview: Resumen
             Select: Selección
@@ -112,11 +118,13 @@ nav:
       - Installation: getting-started/installation.md
       - Quick Start: getting-started/quick-start.md
       - The Interface: getting-started/interface.md
+      - Settings: getting-started/settings.md
   - Tools:
       - Overview: tools/index.md
       - Select: tools/selection-move.md
       - Shapes: tools/shapes.md
       - Pen, Bézier & Nodes: tools/pen-bezier.md
+      - "Path Editing: Knife, Scissors & Eraser": tools/path-editing.md
       - Text: tools/text.md
       - Brush: tools/brush.md
       - Hand & Navigation: tools/hand-navigation.md
@@ -124,6 +132,8 @@ nav:
       - Layers: objects/layers.md
       - Colour & Gradients: objects/color-gradients.md
       - Effects, Filters & Shaders: objects/effects-filters-shaders.md
+      - Shape Effects: objects/shape-effects.md
+      - Patterns: objects/patterns.md
       - Vectorize & AI: objects/vectorize.md
       - 2D Lighting: objects/lighting.md
       - Blend: objects/blend.md
@@ -134,4 +144,6 @@ nav:
   - Files:
       - Project Format (.vtp): files/project-format.md
       - Export & Import: files/export-import.md
+      - Printing: files/print.md
+      - Large Documents & Performance: files/large-documents.md
   - Keyboard Shortcuts: keyboard-shortcuts.md

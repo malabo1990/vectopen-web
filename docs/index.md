@@ -18,12 +18,12 @@ This is the **user manual**: how to install Vectopen, how the three interfaces a
 
 ## What's new in 0.2.5-beta
 
-- **Huge SVGs**: a 500,000-shape SVG is ready in about 5.6 s; simple shapes are drawn in batches, and the app no longer redraws while idle.
-- **Non-destructive patterns**: geometric, decorative, texture and material patterns shared across objects, plus your own from a selection or an image. Open them with the **Patterns** button in the top bar.
-- **Live shape effects** in the **[Effects](objects/effects-filters-shaders.md)** panel: offset, round corners, mirror, radial and grid repeat, roughen, zigzag, twist, arc, wave… on shapes, brush strokes, text and groups.
-- **Print (Ctrl+P)** with a real sheet preview, tiling for posters, crop marks and bleed, or save as PDF.
-- **Path editing**: knife, scissors and vector eraser; node actions (join, split, simplify).
+- **[Huge SVGs](files/large-documents.md)**: a 500,000-shape SVG is ready in about 5.6 s; simple shapes are drawn in batches, and the app no longer redraws while idle.
+- **[Non-destructive patterns](objects/patterns.md)**: geometric, decorative, texture and material patterns shared across objects, plus your own from a selection or an image. Open them with the **Patterns** button in the top bar.
+- **[Live shape effects](objects/shape-effects.md)** in the **Effects** panel: offset, round corners, mirror, radial and grid repeat, roughen, zigzag, twist, arc, wave… on shapes, brush strokes, text and groups.
+- **[Print (Ctrl+P)](files/print.md)** with a real sheet preview, tiling for posters, crop marks and bleed, or save as PDF.
+- **[Path editing](tools/path-editing.md)**: knife, scissors and vector eraser; node actions (join, split, simplify).
 - **[Brush](tools/brush.md) to vector fill**, shortcut schemes (Affinity, Illustrator, Inkscape), fill/stroke in the Smart colour picker.
-- A cleaner, consistent interface: new **Settings** window with categories and search, unified tool panels, tidier Pro layout.
+- A cleaner, consistent interface: new **[Settings](getting-started/settings.md)** window with categories and search, unified tool panels, tidier Pro layout.
 
 Read the full story with screenshots on the [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-11-vectopen-0-2-5-beta), or the release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.5-beta)**.

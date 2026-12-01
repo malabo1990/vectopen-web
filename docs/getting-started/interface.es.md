@@ -44,6 +44,14 @@ Un lienzo grande con paneles flotantes. El panel **Capas** (con las herramientas
 - **Izquierda** — columna de herramientas y Capas.
 - **Derecha** — pestañas acopladas: **Color · Muestras · Trazo** arriba; **Transformar · Texto · Efectos** abajo. La pestaña Texto tiene la tipografía completa; Efectos incluye también filtros y vectorizar.
 
+Desde la 0.2.5 en Pro:
+
+- **Pulsar la pestaña activa pliega su grupo** (otra vez la despliega), como en Affinity, para dar más sitio a Transformar y al resto.
+- La barra de arriba tiene el logo y el nombre de Vectopen a la izquierda (como Modern), un botón **Patrones** y un botón **Exportar** con texto.
+- La pestaña **Patrones** está junto a Efectos (ver [Patrones](../objects/patterns.md)).
+
+![La interfaz Pro](../assets/shots/025_pro.webp)
+
 ## Común a las tres
 
 ### Lienzo
@@ -68,3 +76,13 @@ Se abren desde **⚙** en la barra superior (Modern y Pro) o desde el iconito do
 ### Atajos de teclado
 
 Ver [Atajos de teclado](../keyboard-shortcuts.md).
+
+### Paneles de herramienta y Configuración
+
+Todos los paneles de herramienta (Figuras, Texto, Bézier, Pincel, Iluminación, Fusión, Contenedor, Tabla) comparten el estilo plano del panel Capas: mismos títulos de sección, interruptores, casillas y desplegables. La ventana de **Configuración** tiene categorías y buscador: ver [Configuración](settings.md).
+
+![Paneles de herramienta](../assets/shots/025_paneles.webp)
+
+### Cursor
+
+El cursor moderno de Vectopen (todos los modos) cambia de color según la situación (rojo no permitido / cancelar, gris desactivado, verde hecho, degradado mientras espera) y tiene un **tamaño accesible** (Normal, Grande, Muy grande) en Configuración ▸ Edición y archivos.

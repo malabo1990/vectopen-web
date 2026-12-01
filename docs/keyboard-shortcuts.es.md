@@ -70,3 +70,29 @@ En los campos numéricos, arrastra el valor para cambiarlo: **Mayús** o **Ctrl*
 | Desplazar un panel | Arrastrar con el botón central sobre el inspector o Capas |
 
 Los atajos siguen funcionando con el ratón encima de un panel, siempre que no estés escribiendo en un campo de texto.
+
+## Esquemas de atajos
+
+En el panel del teclado ▸ **Atajos**, **Esquema de atajos** cambia todos los atajos a la distribución de otro programa, para que tus manos ya sepan dónde está cada cosa:
+
+| Esquema | Ejemplos |
+|---|---|
+| **Vectopen** | Los de esta página |
+| **Affinity Designer** | Duplicar Ctrl+J, convertir en curvas Ctrl+Intro… |
+| **Adobe Illustrator** | Elipse L, Rectángulo M, X ya no borra… |
+| **Inkscape** | Seleccionar S / F1, herramientas en las teclas F, Estrella \*, Pincel C… |
+
+Elegir un esquema sustituye los cambios que hayas hecho en los atajos. El panel usa el mismo tamaño de letra que el resto de la interfaz.
+
+![Teclado y ratón con el esquema de Adobe Illustrator](assets/shots/025_atajos.webp)
+
+## Nuevos en la 0.2.5
+
+| Acción | Atajo |
+|---|---|
+| Imprimir | Ctrl+P |
+| Unir nodos | Mayús+J |
+| Unir nodos con línea | Alt+J |
+| Dividir en los nodos | Mayús+B |
+| Grosor del borrador vectorial | [ / ] |
+| Trazo de pincel a figura rellena | Ctrl+Mayús+O |

@@ -44,6 +44,14 @@ A large canvas with floating panels. The **Layers** panel (with the tools in its
 - **Left** — tools column and Layers.
 - **Right** — docked tabs: **Color · Swatches · Stroke** on top; **Transform · Text · Effects** below. The Text tab has the full typography controls; Effects also holds filters and vectorize.
 
+Since 0.2.5 in Pro:
+
+- **Clicking the active tab collapses its group** (click again to expand), like Affinity, so Transform and the rest get more room.
+- The top bar has the Vectopen logo and name on the left (as in Modern), a **Patterns** button and an **Export** button with text.
+- The **Patterns** tab sits next to Effects (see [Patterns](../objects/patterns.md)).
+
+![The Pro interface](../assets/shots/025_pro.webp)
+
 ## Common to all three
 
 ### Canvas
@@ -68,3 +76,13 @@ Open Preferences from **⚙** in the top bar (Modern and Pro) or the small icon 
 ### Keyboard shortcuts
 
 See [Keyboard Shortcuts](../keyboard-shortcuts.md). Every shortcut can be changed from the keyboard panel.
+
+### Tool panels and Settings
+
+All tool panels (Shapes, Text, Bézier, Brush, Lighting, Blend, Container, Table) share the flat style of the Layers panel: same section titles, switches, check boxes and drop-downs. The **Settings** window has categories and search — see [Settings](settings.md).
+
+![Tool panels](../assets/shots/025_paneles.webp)
+
+### Cursor
+
+The modern Vectopen cursor (all modes) changes colour with the situation — red for not allowed / cancel, grey disabled, green done, a gradient while waiting — and has an **accessible size** (Normal, Large, Extra large) in Settings ▸ Editing & files.

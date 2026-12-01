@@ -38,3 +38,11 @@ Dan sombra las **figuras**, los **textos y párrafos** (letra a letra), los **tr
 - Parámetros de la sombra: **color, longitud, difuminado y desvanecer**. **↺ Restablecer** vuelve a los valores de fábrica.
 - Cada objeto tiene la opción **Proyectar sombra** para activarla o desactivarla.
 - Funciona con fluidez con unas 500 figuras y 6 luces.
+
+## Nuevo en la 0.2.5
+
+- **Solo su página**: una luz puede iluminar solo la página en la que está, en vez de también las vecinas.
+- **Luz de línea / área** (━): luz a lo largo de una línea, como un tubo fluorescente o una franja de ventana.
+- **Gobo** (▦): una luz con forma de patrón (ventana, persiana, hojas, puntos) o de **una imagen tuya** (lo blanco deja pasar la luz).
+- **Relieve con la luz de la escena**: el bisel y los efectos 3D toman la iluminación de las luces de la página.
+- **Luces y sombras en SVG y PDF** (también el patrón del gobo).

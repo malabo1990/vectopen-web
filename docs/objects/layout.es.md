@@ -2,7 +2,7 @@
 
 ## Tablas
 
-Clic derecho ▸ **Insertar tabla**. Una tabla se comporta como una tabla de verdad:
+Panel **Texto** ▸ **Tabla** (junto a Texto y Párrafo) inserta una tabla en la página. Una tabla se comporta como una tabla de verdad:
 
 - **Un clic** selecciona la tabla entera (sin tiradores Bézier en su rejilla).
 - **Doble clic en una celda**, también vacía, entra a escribir en ella. Esa celda queda como **celda activa**.
@@ -35,6 +35,10 @@ En el **panel Contenedor**:
 
 ![El panel Contenedor](../assets/shots/contenedor.webp)
 
+### Ajustes por elemento
+
+Selecciona un objeto **dentro** de un contenedor y la sección **Elemento** del panel ajusta solo esa pieza: **Margen exterior**, **Tamaño mínimo**, **Tamaño máximo** y **Rellenar** (ocupa el espacio que sobra cuando el contenedor tiene tamaño fijo). El margen interior y la separación del contenedor también tienen **tiradores en el lienzo**.
+
 ## Componentes
 
 Un **componente** es un objeto reutilizable: todas sus copias son iguales y **editar una cambia las demás**.
@@ -47,6 +51,10 @@ Un **componente** es un objeto reutilizable: todas sus copias son iguales y **ed
 ## Páginas maestras
 
 En el panel **Páginas**, marca **Esta página es maestra**. Lo que pongas en ella (cabecera, pie, número de página…) aparece debajo de las páginas que la usen. En cada página elige **Usar maestra**, o aplícala a **Todas las páginas**.
+
+### Páginas pares e impares, pliegos
+
+Para libros y revistas, el panel Páginas permite elegir una maestra para las **páginas pares (izquierda)** y otra para las **impares (derecha)**, y **Organizar en pliegos** coloca las páginas como un libro abierto: la 1 sola a la derecha y después 2-3, 4-5…
 
 ## Más herramientas de maquetación
 

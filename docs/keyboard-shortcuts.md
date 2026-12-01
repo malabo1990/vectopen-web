@@ -70,3 +70,29 @@ In number fields, drag the value to change it: **Shift** or **Ctrl** = fast, **A
 | Scroll a panel | Middle-button drag over the inspector or Layers |
 
 Shortcuts keep working when the mouse is over a panel, as long as you're not typing in a text field.
+
+## Shortcut schemes
+
+In the keyboard panel ▸ **Shortcuts**, **Shortcut scheme** switches every shortcut to the layout of another program, so your hands already know where things are:
+
+| Scheme | Examples |
+|---|---|
+| **Vectopen** | The defaults on this page |
+| **Affinity Designer** | Duplicate Ctrl+J, convert to curves Ctrl+Enter… |
+| **Adobe Illustrator** | Ellipse L, Rectangle M, X no longer deletes… |
+| **Inkscape** | Select S / F1, tools on the F-keys, Star \*, Brush C… |
+
+Choosing a scheme replaces your own changes to the shortcuts. The panel uses the same text size as the rest of the interface.
+
+![Keyboard & mouse with the Adobe Illustrator scheme](assets/shots/025_atajos.webp)
+
+## New in 0.2.5
+
+| Action | Shortcut |
+|---|---|
+| Print | Ctrl+P |
+| Join nodes | Shift+J |
+| Join nodes with a line | Alt+J |
+| Split at nodes | Shift+B |
+| Vector eraser size | [ / ] |
+| Brush stroke to filled shape | Ctrl+Shift+O |

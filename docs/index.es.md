@@ -18,12 +18,12 @@ Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres in
 
 ## Novedades de la 0.2.5-beta
 
-- **SVG enormes**: un SVG de 500 000 figuras está listo en unos 5,6 s; las figuras sencillas se dibujan en bloques y la app ya no redibuja en reposo.
-- **Patrones no destructivos**: geométricos, decorativos, texturas y materiales compartidos entre objetos, y los tuyos desde una selección o una imagen. Se abren con el botón **Patrones** de la barra de arriba.
-- **Efectos de forma en vivo** en el panel **[Efectos](objects/effects-filters-shaders.md)**: desplazar, redondear esquinas, espejo, repetición radial y en cuadrícula, aspereza, zigzag, torcer, arco, onda… en figuras, trazos de pincel, textos y grupos.
-- **Imprimir (Ctrl+P)** con vista previa real de la hoja, mosaico para carteles, marcas de corte y sangrado, o guardar como PDF.
-- **Edición de trazados**: cuchillo, tijeras y borrador vectorial; acciones de nodos (unir, dividir, simplificar).
+- **[SVG enormes](files/large-documents.md)**: un SVG de 500 000 figuras está listo en unos 5,6 s; las figuras sencillas se dibujan en bloques y la app ya no redibuja en reposo.
+- **[Patrones no destructivos](objects/patterns.md)**: geométricos, decorativos, texturas y materiales compartidos entre objetos, y los tuyos desde una selección o una imagen. Se abren con el botón **Patrones** de la barra de arriba.
+- **[Efectos de forma en vivo](objects/shape-effects.md)** en el panel **Efectos**: desplazar, redondear esquinas, espejo, repetición radial y en cuadrícula, aspereza, zigzag, torcer, arco, onda… en figuras, trazos de pincel, textos y grupos.
+- **[Imprimir (Ctrl+P)](files/print.md)** con vista previa real de la hoja, mosaico para carteles, marcas de corte y sangrado, o guardar como PDF.
+- **[Edición de trazados](tools/path-editing.md)**: cuchillo, tijeras y borrador vectorial; acciones de nodos (unir, dividir, simplificar).
 - **[Pincel](tools/brush.md) a relleno vectorial**, esquemas de atajos (Affinity, Illustrator, Inkscape) y relleno/trazo en el selector de color de Smart.
-- Interfaz más limpia y coherente: nueva ventana de **Configuración** con categorías y buscador, paneles de herramienta unificados y Pro más ordenado.
+- Interfaz más limpia y coherente: nueva ventana de **[Configuración](getting-started/settings.md)** con categorías y buscador, paneles de herramienta unificados y Pro más ordenado.
 
 Lee la historia completa con capturas en el [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-11-vectopen-0-2-5-beta), o las notas en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.2.5-beta)**.

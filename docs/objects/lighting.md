@@ -38,3 +38,11 @@ Everything updates **in real time**, also while typing or dragging a number in t
 - Shadow settings: **colour, length, blur and fade**. **↺ Reset** restores the defaults.
 - Each object has a **Cast shadow** option to turn it on or off.
 - It runs smoothly with about 500 shapes and 6 lights.
+
+## New in 0.2.5
+
+- **Only its page**: a light can light only the page it is on, instead of the neighbouring pages too.
+- **Line / area light** (━): light along a line, like a fluorescent tube or a window strip.
+- **Gobo** (▦): a light shaped by a pattern — window, blinds, leaves, dots — or by **your own image** (white lets the light through).
+- **Relief lit by the scene**: the bevel and 3D effects take their lighting from the lights of the page.
+- **Lights and shadows in SVG and PDF** (the gobo pattern too).

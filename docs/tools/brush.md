@@ -55,3 +55,16 @@ Hold **Shift** and drag on the canvas to resize the brush, in **any direction**:
 ## Editing a stroke
 
 **Double-click** a brush stroke to edit it by its nodes: it becomes a curve with few nodes and keeps the pressure. Right-click ▸ **Convert stroke to outline** turns it into a filled shape.
+
+## Vector fill (brush → filled shape)
+
+In the **Vector fill** section of the brush panel:
+
+- **When done, convert to fill (SVG)**: every stroke becomes an **editable filled shape** with the same outline as soon as you release the pen. Drawing and converting are a single undo step.
+- **Convert selected strokes to fill**: does the same with strokes you already drew (also **Ctrl+Shift+O**).
+
+![The Brush panel with the Vector fill option](../assets/shots/025_pincel_relleno.webp)
+
+## Vector eraser
+
+The **Eraser** section has the **Vector eraser**: drag over shapes to erase areas of them (the result is still vector). **[** and **]** change its size. See [Path Editing](path-editing.md).

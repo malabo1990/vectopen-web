@@ -39,6 +39,19 @@ You can export a whole **artboard** or only the **selected objects** (cropped to
 - To keep **everything exactly as on screen**, export to **PNG** (or WEBP) at 2× or more.
 - **TSCN / SCN** export creates plain Godot nodes (polygons, lines, labels, images) that open in any Godot project without Vectopen; effects, filters and shaders are not included.
 
+## Export slices
+
+An **export slice** is a named area of the page that you export on its own, in several formats at once — handy for icons, social images or the parts of a web design.
+
+- Right-click a shape ▸ **Make export slice**: its area becomes a slice with its name. Slices are not printed and are not part of the page export.
+- Right-click ▸ **Export slices…**: choose a folder and every slice of the active page is exported as **PNG at 1× and 2×** and as **SVG**.
+
+From a script: `api.add_slice(Rect2(...), "icon")` and `api.export_slices(folder, ["png", "svg", "pdf"], [1, 2])`.
+
+## Printing
+
+To print or make a print-ready PDF with tiling and crop marks, see [Printing](print.md).
+
 ## Importing
 
 Drag a file onto the canvas, or use **Open / Import**.

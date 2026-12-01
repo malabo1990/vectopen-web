@@ -55,3 +55,16 @@ Mantén **Mayús** y arrastra en el lienzo para cambiar el tamaño del pincel, e
 ## Editar un trazo
 
 **Doble clic** sobre un trazo de pincel para editarlo por sus nodos: se convierte en una curva con pocos nodos y conserva la presión. Clic derecho ▸ **Convertir trazo en contorno** lo convierte en una figura rellena.
+
+## Relleno vectorial (pincel → figura rellena)
+
+En la sección **Relleno vectorial** del panel del pincel:
+
+- **Al terminar, convertir en relleno (SVG)**: cada trazo pasa a ser una **figura rellena editable** con el mismo contorno en cuanto sueltas el lápiz. Dibujar y convertir es un solo paso de deshacer.
+- **Convertir trazos seleccionados en relleno**: hace lo mismo con trazos que ya dibujaste (también **Ctrl+Mayús+O**).
+
+![El panel Pincel con la opción de relleno vectorial](../assets/shots/025_pincel_relleno.webp)
+
+## Borrador vectorial
+
+La sección **Borrador** tiene el **Borrador vectorial**: arrastra sobre figuras para borrar zonas (el resultado sigue siendo vectorial). **[** y **]** cambian el grosor. Ver [Edición de trazados](path-editing.md).

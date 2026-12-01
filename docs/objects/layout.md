@@ -2,7 +2,7 @@
 
 ## Tables
 
-Right-click ▸ **Insert table**. A table behaves like a real table:
+**Text** panel ▸ **Table** (next to Text and Paragraph) inserts a table on the page. A table behaves like a real table:
 
 - **One click** selects the whole table (no Bézier handles on its grid).
 - **Double-click a cell**, even an empty one, to type in it. That cell becomes the **active cell**.
@@ -35,6 +35,10 @@ In the **Container panel**:
 
 ![The Container panel](../assets/shots/contenedor.webp)
 
+### Per-item settings
+
+Select an object **inside** a container and the **Item** section of the panel adjusts just that piece: **Outer margin**, **Minimum size**, **Maximum size** and **Fill** (takes the remaining space when the container has a fixed size). The container's padding and gap also have **handles on the canvas**.
+
 ## Components
 
 A **component** is a reusable object: all its copies are the same and **editing one updates the rest**.
@@ -47,6 +51,10 @@ A **component** is a reusable object: all its copies are the same and **editing 
 ## Master pages
 
 In the **Pages** panel, tick **This page is a master**. Whatever you put on it (header, footer, page number…) shows under the pages that use it. On each page choose **Use master**, or apply it to **All pages**.
+
+### Odd and even pages, spreads
+
+For books and magazines, the Pages panel lets you choose one master for **even pages (left)** and another for **odd pages (right)**, and **Arrange in spreads** lays the pages out like an open book: page 1 alone on the right, then 2-3, 4-5…
 
 ## More layout tools
 

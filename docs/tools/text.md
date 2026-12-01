@@ -8,6 +8,8 @@
 
 Hold **Ctrl** (**Cmd** on macOS) and drag vertically on a text to scale its size interactively.
 
+The **Text** panel also has a **Table** button next to Text and Paragraph: it inserts a table on the page (see [Tables](../objects/layout.md#tables)).
+
 ## Typography
 
 With a text selected, the typography controls are in the inspector (Modern), in the **Text** tab (Pro) or in the text panel (Smart):

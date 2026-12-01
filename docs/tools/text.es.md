@@ -8,6 +8,8 @@
 
 Mantén **Ctrl** (**Cmd** en macOS) y arrastra en vertical sobre un texto para cambiar su tamaño de forma interactiva.
 
+El panel **Texto** también tiene un botón **Tabla** junto a Texto y Párrafo: inserta una tabla en la página (ver [Tablas](../objects/layout.md#tablas)).
+
 ## Tipografía
 
 Con un texto seleccionado, los controles de tipografía están en el inspector (Modern), en la pestaña **Texto** (Pro) o en el panel de texto (Smart):

@@ -39,6 +39,19 @@ Puedes exportar una **mesa de trabajo** entera o solo los **objetos seleccionado
 - Para conservar **todo exactamente como en pantalla**, exporta a **PNG** (o WEBP) a 2× o más.
 - La exportación **TSCN / SCN** crea nodos normales de Godot (polígonos, líneas, etiquetas, imágenes) que se abren en cualquier proyecto de Godot sin Vectopen; no incluye efectos, filtros ni shaders.
 
+## Sectores de exportación
+
+Un **sector de exportación** es una zona con nombre de la página que se exporta por separado, en varios formatos a la vez: útil para iconos, imágenes para redes o las piezas de un diseño web.
+
+- Clic derecho sobre una figura ▸ **Convertir en sector de exportación**: su zona pasa a ser un sector con su nombre. Los sectores no se imprimen ni salen al exportar la página.
+- Clic derecho ▸ **Exportar sectores…**: elige una carpeta y cada sector de la página activa se exporta en **PNG a 1× y 2×** y en **SVG**.
+
+Desde un script: `api.add_slice(Rect2(...), "icono")` y `api.export_slices(carpeta, ["png", "svg", "pdf"], [1, 2])`.
+
+## Imprimir
+
+Para imprimir o sacar un PDF listo para imprenta con mosaico y marcas de corte, ver [Imprimir](print.md).
+
 ## Importar
 
 Arrastra un archivo al lienzo, o usa **Abrir / Importar**.
