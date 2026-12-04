@@ -1,5 +1,19 @@
 [
   {
+    "slug": "2026-12-vectopen-ux-and-whats-next",
+    "title": "Rethinking UX in professional vector editing: Vectopen's vision and what's coming next",
+    "date": "2026-12-04",
+    "summary": "An open discussion about Vectopen's focus on User Experience, Smart UI, Blender-inspired contextual menus, experimental shaders like Fake Pixel Shader, and what's coming in versions 0.3, 0.4, and 0.5.",
+    "tags": [
+      "community",
+      "ux",
+      "roadmap",
+      "shaders",
+      "discussion"
+    ],
+    "draft": false
+  },
+  {
     "slug": "2026-11-vectopen-0-2-5-beta",
     "title": "Vectopen 0.2.5-beta: 500,000-shape SVGs in seconds, patterns, live shape effects, printing and a cleaner interface",
     "date": "2026-11-30",
