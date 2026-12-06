@@ -1,5 +1,19 @@
 [
   {
+    "slug": "2026-12-vectopen-0-3-preview-3d",
+    "title": "Coming in Vectopen 0.3: pose a 3D mannequin on the canvas, 3D shapes, patterns as 3D textures and live effects on 3D",
+    "date": "2026-12-06",
+    "summary": "A preview of what is coming in 0.3.0-beta (in development, not released yet): pose the 3D mannequin directly on the canvas like in Clip Studio Paint, 8 new 3D shapes, patterns that wrap 3D objects, shape and layer effects on 3D, sharp 3D at any zoom, extrusion up to 27× faster and a spell checker. With an honest comparison and the list of what is not good yet.",
+    "tags": [
+      "preview",
+      "3d",
+      "effects",
+      "patterns",
+      "performance"
+    ],
+    "draft": false
+  },
+  {
     "slug": "2026-12-vectopen-ux-and-whats-next",
     "title": "Rethinking UX in professional vector editing: Vectopen's vision and what's coming next",
     "date": "2026-12-04",
