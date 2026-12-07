@@ -73,7 +73,7 @@ window.VECTOPEN_I18N.strings.zh = {
   "dl.lead": "直接下载适合你系统的版本，或用 Godot 4.7 从源代码运行。",
   "dl.releases": "发布版本 &rarr;",
   "dl.buildpreset": "构建预设 &rarr;",
-  "dl.alpha": "Alpha",
+  "dl.alpha": "稳定版",
   "dl.allreleases": "全部版本 &rarr;",
   "dl.vers.h": "所有版本",
   "dl.vers.lead": "每个版本的日期、说明和文件。旧版本仍可下载。",

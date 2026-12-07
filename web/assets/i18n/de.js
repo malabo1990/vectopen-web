@@ -73,7 +73,7 @@ window.VECTOPEN_I18N.strings.de = {
   "dl.lead": "Lade es direkt für dein System herunter oder starte es aus dem Quellcode mit Godot 4.7.",
   "dl.releases": "Releases &rarr;",
   "dl.buildpreset": "Build-Preset &rarr;",
-  "dl.alpha": "Alpha",
+  "dl.alpha": "Stabil",
   "dl.allreleases": "Alle Versionen &rarr;",
   "dl.vers.h": "Alle Versionen",
   "dl.vers.lead": "Jede Version mit Datum, Hinweisen und Dateien. Ältere Versionen bleiben verfügbar.",

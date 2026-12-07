@@ -73,7 +73,7 @@ window.VECTOPEN_I18N.strings.ja = {
   "dl.lead": "お使いのシステム向けに直接ダウンロードするか、Godot 4.7 でソースから実行できます。",
   "dl.releases": "リリース &rarr;",
   "dl.buildpreset": "ビルドプリセット &rarr;",
-  "dl.alpha": "アルファ",
+  "dl.alpha": "安定版",
   "dl.allreleases": "すべてのバージョン &rarr;",
   "dl.vers.h": "すべてのバージョン",
   "dl.vers.lead": "各バージョンの日付、リリースノート、ファイル。以前のバージョンも引き続き入手できます。",

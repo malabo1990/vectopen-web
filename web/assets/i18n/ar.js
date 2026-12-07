@@ -73,7 +73,7 @@ window.VECTOPEN_I18N.strings.ar = {
   "dl.lead": "نزّله مباشرة لنظامك، أو شغّله من الشيفرة المصدرية باستخدام Godot 4.7.",
   "dl.releases": "الإصدارات &larr;",
   "dl.buildpreset": "إعداد البناء &larr;",
-  "dl.alpha": "ألفا",
+  "dl.alpha": "مستقرة",
   "dl.allreleases": "كل الإصدارات &larr;",
   "dl.vers.h": "كل الإصدارات",
   "dl.vers.lead": "كل إصدار مع تاريخه وملاحظاته وملفاته. تبقى الإصدارات السابقة متاحة.",

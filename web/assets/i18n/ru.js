@@ -73,7 +73,7 @@ window.VECTOPEN_I18N.strings.ru = {
   "dl.lead": "Скачайте напрямую для своей системы или запустите из исходников с Godot 4.7.",
   "dl.releases": "Релизы &rarr;",
   "dl.buildpreset": "Пресет сборки &rarr;",
-  "dl.alpha": "Альфа",
+  "dl.alpha": "Стабильная",
   "dl.allreleases": "Все версии &rarr;",
   "dl.vers.h": "Все версии",
   "dl.vers.lead": "Каждая версия с датой, описанием и файлами. Старые версии остаются доступными.",

@@ -1,5 +1,19 @@
 [
   {
+    "slug": "2026-12-vectopen-0-3-0",
+    "title": "Vectopen 0.3.0: no more beta label — 3D for graphic design, a width tool, vertical text and a calmer interface",
+    "date": "2026-12-07",
+    "summary": "The first Vectopen without the beta label. Pose a 3D mannequin on the canvas, 8 basic 3D shapes with patterns and effects, a rebuilt Blend, a width tool for variable strokes, vertical Japanese/Chinese/Korean text, a spell checker, a Figma-style Modern inspector, an Affinity-style Pro mode and a light theme that finally stays readable. Plus an honest list of what is still not good.",
+    "tags": [
+      "release",
+      "3d",
+      "interface",
+      "typography",
+      "performance"
+    ],
+    "draft": false
+  },
+  {
     "slug": "2026-12-vectopen-0-3-preview-3d",
     "title": "Coming in Vectopen 0.3: pose a 3D mannequin on the canvas, 3D shapes, patterns as 3D textures and live effects on 3D",
     "date": "2026-12-06",

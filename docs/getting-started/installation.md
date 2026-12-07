@@ -4,7 +4,7 @@ Download the package for your system from the **[download page](https://malabo19
 
 ## Status by system
 
-| System | Status in 0.2.5-beta |
+| System | Status in 0.3.0 |
 |---|---|
 | **Linux** | Tested — this is where Vectopen is developed |
 | **Windows** | Built and packaged (installer and portable `.zip`); tested with Wine, feedback from real PCs welcome |

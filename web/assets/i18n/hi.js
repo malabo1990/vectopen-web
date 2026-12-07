@@ -73,7 +73,7 @@ window.VECTOPEN_I18N.strings.hi = {
   "dl.lead": "अपने सिस्टम के लिए सीधे डाउनलोड करें, या Godot 4.7 के साथ सोर्स से चलाएँ।",
   "dl.releases": "रिलीज़ &rarr;",
   "dl.buildpreset": "बिल्ड प्रीसेट &rarr;",
-  "dl.alpha": "अल्फ़ा",
+  "dl.alpha": "स्थिर",
   "dl.allreleases": "सभी संस्करण &rarr;",
   "dl.vers.h": "सभी संस्करण",
   "dl.vers.lead": "हर संस्करण उसकी तारीख, नोट्स और फ़ाइलों के साथ। पुराने संस्करण उपलब्ध रहते हैं।",

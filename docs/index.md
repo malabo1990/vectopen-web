@@ -4,8 +4,8 @@
 
 This is the **user manual**: how to install Vectopen, how the three interfaces are laid out, what each tool and panel does, and how to save, export and automate your work.
 
-!!! info "Current version: 0.2.5-beta"
-    This is a **beta**: most things work, some don't yet, and you will find bugs. Each page says plainly when something is incomplete. If something breaks, please tell us on **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** or open an issue on **[GitHub](https://github.com/malabo1990/-Vectopen/issues)**.
+!!! info "Current version: 0.3.0"
+    The first version without the *beta* label: the basics are stable, and each page still says plainly when something is incomplete. If something breaks, please tell us on **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** or open an issue on **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (the **Report a bug** button in Vectopen fills it in for you).
 
 ## Where to start
 
@@ -16,7 +16,18 @@ This is the **user manual**: how to install Vectopen, how the three interfaces a
 - **Automating:** [Scripts & Add-ons](automation/scripts-addons.md) · [MCP Server (AI)](integrations/mcp-server.md)
 - **Files:** [Project Format](files/project-format.md) · [Export & Import](files/export-import.md)
 
-## What's new in 0.2.5-beta
+## What's new in 0.3.0
+
+- **3D for graphic design**: pose the **3D mannequin** directly on the canvas, 8 basic **3D shapes**, patterns as 3D textures, layer effects, filters and shape effects on 3D, sharper 3D at any zoom and extrusion up to 27× faster.
+- **[Blend](objects/blend.md)** rebuilt: cleaner shapes, holes, open ↔ closed paths, perceptual colour (OKLab), easing and curved paths, and blends between 3D objects.
+- **Width tool (Shift+W)** for variable stroke width on paths, shapes and brush strokes; brush strokes with their own fill.
+- **Vertical text** for Japanese, Chinese and Korean (*Advanced lettering → Orientation*), and a **spell checker** per language in the Text panel.
+- **A cleaner interface**: Figma-style Modern inspector with collapsible sections, Affinity-style Pro mode (context bar, status bar, split Studio), Layers / Pages / Assets with the same look, switches instead of checkboxes, and a light theme without white-on-grey hover states.
+- **Bug reports** list errors per feature and offer to send a report after an unexpected exit; about 2.8 s faster start-up.
+
+Read the full story with screenshots on the [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-12-vectopen-0-3-0), or the release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.0)**.
+
+## Earlier: 0.2.5-beta
 
 - **[Huge SVGs](files/large-documents.md)**: a 500,000-shape SVG is ready in about 5.6 s; simple shapes are drawn in batches, and the app no longer redraws while idle.
 - **[Non-destructive patterns](objects/patterns.md)**: geometric, decorative, texture and material patterns shared across objects, plus your own from a selection or an image. Open them with the **Patterns** button in the top bar.

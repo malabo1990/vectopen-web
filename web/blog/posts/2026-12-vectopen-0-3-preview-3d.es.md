@@ -6,6 +6,8 @@ tags: [preview, 3d, effects, patterns, performance]
 draft: false
 ---
 
+> **Actualización (7 de diciembre):** ya ha salido la 0.3.0. Lee el [artículo de la versión](./post.html?p=2026-12-vectopen-0-3-0).
+
 Esto es un **adelanto de lo que llega en Vectopen 0.3.0-beta**, hecho hoy. Es
 solo información: la versión sigue en desarrollo y **aún no está publicada**, y
 por ahora solo se ha probado en **Linux**.
