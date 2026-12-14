@@ -4,8 +4,8 @@
 
 Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres interfaces, qué hace cada herramienta y panel, y cómo guardar, exportar y automatizar tu trabajo.
 
-!!! info "Versión actual: 0.3.0"
-    La primera versión sin la etiqueta *beta*: lo básico es estable y cada página sigue diciendo claramente cuando algo está incompleto. Si algo falla, cuéntalo en **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** o abre un issue en **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (el botón **Informar de un error** de Vectopen lo rellena por ti).
+!!! info "Versión actual: 0.3.1"
+    Fusión 3D más rápida, panel de tableta y acceso rápido. Lo básico es estable y cada página sigue diciendo claramente cuando algo está incompleto. Si algo falla, cuéntalo en **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** o abre un issue en **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (el botón **Informar de un error** de Vectopen lo rellena por ti).
 
 ## Por dónde empezar
 
@@ -16,7 +16,18 @@ Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres in
 - **Automatizar:** [Scripts y complementos](automation/scripts-addons.md) · [Servidor MCP (IA)](integrations/mcp-server.md)
 - **Archivos:** [Formato de proyecto](files/project-format.md) · [Exportar e importar](files/export-import.md)
 
-## Novedades de la 0.3.0
+## Novedades de la 0.3.1
+
+- **Tabletas gráficas**: panel nuevo (curva de presión, botones laterales, goma y zona de prueba en vivo) para Wacom, Huion y XP-Pen sin el programa del fabricante, y botón *Informar de un problema con la tableta*.
+- **Linux**: el lápiz vuelve a desplazar la vista y hacer zoom (botón central / Ctrl + central); los paquetes arrancan como en la 0.2.5 (`VECTOPEN_WAYLAND=1` para Wayland nativo).
+- **Rendimiento**: Fusión 3D de texto con trazo fluida con 50–100 pasos, cambio de tema en ~0,3 s en vez de 27 s, autoguardado en segundo plano y modo ligero para ordenadores antiguos.
+- **Acceso rápido (Smart)**: clic derecho en el lienzo abre una tarjeta con las acciones de lo que hay debajo (figura, trazo, esquina, texto, nodo…), con vista en vivo.
+- **Texto y efectos**: caja de texto única y justa, trazo de texto vectorial a todo zoom, efectos con la forma real (agujeros incluidos), 32 filtros nuevos y 22 plantillas de material.
+- **MCP 0.2.0**: herramientas de IA que cambian solo lo pedido y nunca tu selección; ejecutar scripts va apagado por defecto.
+
+Notas de la versión en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.1)**.
+
+## Antes: 0.3.0
 
 - **3D para diseño gráfico**: posar el **maniquí 3D** directamente en el lienzo, 8 **figuras 3D** básicas, patrones como textura 3D, efectos de capa, filtros y efectos de forma sobre el 3D, 3D nítido con cualquier zoom y extrusión hasta 27 veces más rápida.
 - **[Fusión](objects/blend.md)** renovada: formas más limpias, agujeros, abierto ↔ cerrado, color perceptual (OKLab), aceleración y recorrido curvo, y fusión entre objetos 3D.

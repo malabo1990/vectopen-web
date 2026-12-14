@@ -4,7 +4,7 @@ Descarga el paquete para tu sistema desde la **[página de descargas](https://ma
 
 ## Estado por sistema
 
-| Sistema | Estado en la 0.3.0 |
+| Sistema | Estado en la 0.3.1 |
 |---|---|
 | **Linux** | Probado — es donde se desarrolla Vectopen |
 | **Windows** | Compilado y empaquetado (instalador y `.zip` portátil); probado con Wine, se agradecen pruebas en PC reales |

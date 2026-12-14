@@ -4,8 +4,8 @@
 
 This is the **user manual**: how to install Vectopen, how the three interfaces are laid out, what each tool and panel does, and how to save, export and automate your work.
 
-!!! info "Current version: 0.3.0"
-    The first version without the *beta* label: the basics are stable, and each page still says plainly when something is incomplete. If something breaks, please tell us on **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** or open an issue on **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (the **Report a bug** button in Vectopen fills it in for you).
+!!! info "Current version: 0.3.1"
+    Faster 3D blends, tablet panel and quick access. The basics are stable, and each page still says plainly when something is incomplete. If something breaks, please tell us on **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** or open an issue on **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (the **Report a bug** button in Vectopen fills it in for you).
 
 ## Where to start
 
@@ -16,7 +16,18 @@ This is the **user manual**: how to install Vectopen, how the three interfaces a
 - **Automating:** [Scripts & Add-ons](automation/scripts-addons.md) · [MCP Server (AI)](integrations/mcp-server.md)
 - **Files:** [Project Format](files/project-format.md) · [Export & Import](files/export-import.md)
 
-## What's new in 0.3.0
+## What's new in 0.3.1
+
+- **Graphics tablets**: a new tablet panel (pressure curve, side buttons, eraser, live test area) for Wacom, Huion and XP-Pen without the vendor driver, and a *Report a tablet problem* button.
+- **Linux**: the pen can pan and zoom again (middle button / Ctrl + middle); packages start like 0.2.5 did (set `VECTOPEN_WAYLAND=1` for native Wayland).
+- **Performance**: a 3D blend of stroked text runs smoothly with 50–100 steps, theme changes take ~0.3 s instead of 27 s, background autosave, and a light mode for older computers.
+- **Quick access (Smart)**: right-click on the canvas opens a card with the actions for what is under the mouse (shape, stroke, corner, text, node…), with live preview.
+- **Text and effects**: one tight text box, vector text stroke at any zoom, effects that follow the real shape (holes included), 32 new filters and 22 material templates.
+- **MCP 0.2.0**: AI tools that change only what you ask and never your selection; running scripts is off by default.
+
+Release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.1)**.
+
+## Earlier: 0.3.0
 
 - **3D for graphic design**: pose the **3D mannequin** directly on the canvas, 8 basic **3D shapes**, patterns as 3D textures, layer effects, filters and shape effects on 3D, sharper 3D at any zoom and extrusion up to 27× faster.
 - **[Blend](objects/blend.md)** rebuilt: cleaner shapes, holes, open ↔ closed paths, perceptual colour (OKLab), easing and curved paths, and blends between 3D objects.
