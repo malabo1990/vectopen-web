@@ -1,14 +1,14 @@
 [
   {
     "slug": "2026-12-vectopen-0-3-1",
-    "title": "Vectopen 0.3.1: smooth 3D text with 100 steps, a graphics tablet panel and quick access on right-click",
+    "title": "Vectopen 0.3.1: what if an editor didn't need panels? The right-click experiment",
     "date": "2026-12-15",
-    "summary": "The first 0.3.x update. A 3D blend of stroked text now runs at 60 fps with 100 steps (it dropped to about 25 before), the pen pans and zooms again on Linux, a new tablet panel works without the vendor driver, right-click opens a quick-access card in Smart mode, and the theme switches in 0.3 s instead of 27 s. Plus the honest list of what is still not good.",
+    "summary": "The first 0.3.x update starts with an experiment: a quick-access card on right-click that shows exactly the settings of what is under your cursor, so you don't have to hunt through panels and menus. Also: 3D text that stays smooth with 100 steps, the pen working again on Linux, a graphics tablet panel and a much faster app. I'd love to know what you think of the idea.",
     "tags": [
       "release",
-      "performance",
+      "interface",
       "tablet",
-      "interface"
+      "performance"
     ],
     "draft": false
   },
