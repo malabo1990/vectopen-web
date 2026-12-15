@@ -25,7 +25,7 @@ Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres in
 - **Texto y efectos**: caja de texto única y justa, trazo de texto vectorial a todo zoom, efectos con la forma real (agujeros incluidos), 32 filtros nuevos y 22 plantillas de material.
 - **MCP 0.2.0**: herramientas de IA que cambian solo lo pedido y nunca tu selección; ejecutar scripts va apagado por defecto.
 
-Notas de la versión en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.1)**.
+Lee la historia completa en el [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-12-vectopen-0-3-1), o las notas en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.1)**.
 
 ## Antes: 0.3.0
 

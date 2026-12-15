@@ -1,5 +1,18 @@
 [
   {
+    "slug": "2026-12-vectopen-0-3-1",
+    "title": "Vectopen 0.3.1: smooth 3D text with 100 steps, a graphics tablet panel and quick access on right-click",
+    "date": "2026-12-15",
+    "summary": "The first 0.3.x update. A 3D blend of stroked text now runs at 60 fps with 100 steps (it dropped to about 25 before), the pen pans and zooms again on Linux, a new tablet panel works without the vendor driver, right-click opens a quick-access card in Smart mode, and the theme switches in 0.3 s instead of 27 s. Plus the honest list of what is still not good.",
+    "tags": [
+      "release",
+      "performance",
+      "tablet",
+      "interface"
+    ],
+    "draft": false
+  },
+  {
     "slug": "2026-12-vectopen-0-3-0",
     "title": "Vectopen 0.3.0: no more beta label — 3D for graphic design, a width tool, vertical text and a calmer interface",
     "date": "2026-12-07",

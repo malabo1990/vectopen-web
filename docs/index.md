@@ -25,7 +25,7 @@ This is the **user manual**: how to install Vectopen, how the three interfaces a
 - **Text and effects**: one tight text box, vector text stroke at any zoom, effects that follow the real shape (holes included), 32 new filters and 22 material templates.
 - **MCP 0.2.0**: AI tools that change only what you ask and never your selection; running scripts is off by default.
 
-Release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.1)**.
+Read the full story on the [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-12-vectopen-0-3-1), or the release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.1)**.
 
 ## Earlier: 0.3.0
 
