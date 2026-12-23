@@ -4,8 +4,8 @@
 
 Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres interfaces, qué hace cada herramienta y panel, y cómo guardar, exportar y automatizar tu trabajo.
 
-!!! info "Versión actual: 0.3.1"
-    Fusión 3D más rápida, panel de tableta y acceso rápido. Lo básico es estable y cada página sigue diciendo claramente cuando algo está incompleto. Si algo falla, cuéntalo en **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** o abre un issue en **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (el botón **Informar de un error** de Vectopen lo rellena por ti).
+!!! info "Versión actual: 0.3.2"
+    Texto en curva, párrafos completos y exportación igual a la pantalla. Lo básico es estable y cada página sigue diciendo claramente cuando algo está incompleto. Si algo falla, cuéntalo en **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** o abre un issue en **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (el botón **Informar de un error** de Vectopen lo rellena por ti).
 
 ## Por dónde empezar
 
@@ -16,7 +16,20 @@ Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres in
 - **Automatizar:** [Scripts y complementos](automation/scripts-addons.md) · [Servidor MCP (IA)](integrations/mcp-server.md)
 - **Archivos:** [Formato de proyecto](files/project-format.md) · [Exportar e importar](files/export-import.md)
 
-## Novedades de la 0.3.1
+## Novedades de la 0.3.2
+
+- **Texto en curva**: funciona sobre trazados Bézier, pinceles y figuras, y sigue siendo editable. Admite a la vez patrón, trazo, efectos, filtros, máscara y fusión 3D, con guías de inicio (verde) y final (rojo).
+- **Párrafos**: espacio antes y después, sangría, letra capital, listas con viñetas o números y tabuladores con relleno.
+- **Exportar**: nuevo formato `.vtp`; SVG, PDF y EPS se ven como en el lienzo, con efectos y degradados vectoriales.
+- **Efectos en grupos e imágenes**, y máscaras de *trazos* o de *relleno y trazos*.
+- **Interfaz**: barra de pinceles, trabajos recientes con vista previa, panel de archivos compacto y reglas con contraste automático.
+- **Rendimiento**: 500 clones con efectos se mueven con fluidez, el arranque es alrededor de 1 segundo más rápido y se usa menos memoria.
+
+Los documentos con **degradado circular** en figuras alargadas se verán distintos: ahora el círculo es redondo, no un óvalo.
+
+Notas de la versión en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.2)**.
+
+## Antes: 0.3.1
 
 - **Tabletas gráficas**: panel nuevo (curva de presión, botones laterales, goma y zona de prueba en vivo) para Wacom, Huion y XP-Pen sin el programa del fabricante, y botón *Informar de un problema con la tableta*.
 - **Linux**: el lápiz vuelve a desplazar la vista y hacer zoom (botón central / Ctrl + central); los paquetes arrancan como en la 0.2.5 (`VECTOPEN_WAYLAND=1` para Wayland nativo).

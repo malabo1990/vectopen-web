@@ -4,8 +4,8 @@
 
 This is the **user manual**: how to install Vectopen, how the three interfaces are laid out, what each tool and panel does, and how to save, export and automate your work.
 
-!!! info "Current version: 0.3.1"
-    Faster 3D blends, tablet panel and quick access. The basics are stable, and each page still says plainly when something is incomplete. If something breaks, please tell us on **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** or open an issue on **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (the **Report a bug** button in Vectopen fills it in for you).
+!!! info "Current version: 0.3.2"
+    Text on a curve, full paragraph controls and exports that match the canvas. The basics are stable, and each page still says plainly when something is incomplete. If something breaks, please tell us on **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** or open an issue on **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (the **Report a bug** button in Vectopen fills it in for you).
 
 ## Where to start
 
@@ -16,7 +16,20 @@ This is the **user manual**: how to install Vectopen, how the three interfaces a
 - **Automating:** [Scripts & Add-ons](automation/scripts-addons.md) · [MCP Server (AI)](integrations/mcp-server.md)
 - **Files:** [Project Format](files/project-format.md) · [Export & Import](files/export-import.md)
 
-## What's new in 0.3.1
+## What's new in 0.3.2
+
+- **Text on a curve**: works on Bézier paths, brush strokes and shapes, and stays editable. Pattern, stroke, effects, filters, mask and 3D blend can all be used at once, with start (green) and end (red) guides.
+- **Paragraphs**: space before and after, indents, drop caps, bulleted and numbered lists, and tab stops with leaders.
+- **Export**: new `.vtp` export; SVG, PDF and EPS look like the canvas, with effects and vector gradients.
+- **Effects on groups and images**, and masks by *stroke* or by *fill and stroke*.
+- **Interface**: brush bar, recent work with previews, a compact file panel and rulers with automatic contrast.
+- **Performance**: 500 clones with effects move smoothly, startup is about 1 second faster and memory use is lower.
+
+Documents with a **circular gradient** on stretched shapes will look different: the circle is now round, not an oval.
+
+Release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.2)**.
+
+## Earlier: 0.3.1
 
 - **Graphics tablets**: a new tablet panel (pressure curve, side buttons, eraser, live test area) for Wacom, Huion and XP-Pen without the vendor driver, and a *Report a tablet problem* button.
 - **Linux**: the pen can pan and zoom again (middle button / Ctrl + middle); packages start like 0.2.5 did (set `VECTOPEN_WAYLAND=1` for native Wayland).
