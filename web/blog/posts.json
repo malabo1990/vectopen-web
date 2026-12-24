@@ -1,5 +1,18 @@
 [
   {
+    "slug": "2026-12-vectopen-0-3-2",
+    "title": "Vectopen 0.3.2: text that follows your shapes, real paragraphs and exports that match the canvas",
+    "date": "2026-12-24",
+    "summary": "Text can now sit on any Bézier path, brush stroke or shape and stay editable, with patterns, effects, masks and 3D at the same time. Also: drop caps, lists and tab stops, SVG, PDF and EPS that look like the canvas, a new brush bar and heavy documents that stay smooth. Plus an honest list of what is still not right.",
+    "tags": [
+      "release",
+      "typography",
+      "export",
+      "performance"
+    ],
+    "draft": false
+  },
+  {
     "slug": "2026-12-vectopen-0-3-1",
     "title": "Vectopen 0.3.1: what if an editor didn't need panels? The right-click experiment",
     "date": "2026-12-15",

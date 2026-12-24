@@ -27,7 +27,7 @@ Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres in
 
 Los documentos con **degradado circular** en figuras alargadas se verán distintos: ahora el círculo es redondo, no un óvalo.
 
-Notas de la versión en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.2)**.
+Lee el artículo completo en el [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-12-vectopen-0-3-2), o las notas en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.2)**.
 
 ## Antes: 0.3.1
 

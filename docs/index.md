@@ -27,7 +27,7 @@ This is the **user manual**: how to install Vectopen, how the three interfaces a
 
 Documents with a **circular gradient** on stretched shapes will look different: the circle is now round, not an oval.
 
-Release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.2)**.
+Read the full story on the [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-12-vectopen-0-3-2), or the release notes on **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.2)**.
 
 ## Earlier: 0.3.1
 
