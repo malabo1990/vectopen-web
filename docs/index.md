@@ -22,6 +22,8 @@ This is the **user manual**: how to install Vectopen, how the three interfaces a
 - **Paragraphs**: space before and after, indents, drop caps, bulleted and numbered lists, and tab stops with leaders.
 - **Export**: new `.vtp` export; SVG, PDF and EPS look like the canvas, with effects and vector gradients.
 - **Effects on groups and images**, and masks by *stroke* or by *fill and stroke*.
+- **Quick access (Smart)**: the right-click card is reorganised, one row per group and nothing repeated, with boolean operations for several objects.
+- **Containers**: gaps, margins and size are dragged on the canvas; compact panel with icons. **Text can be a mask**.
 - **Interface**: brush bar, recent work with previews, a compact file panel and rulers with automatic contrast.
 - **Performance**: 500 clones with effects move smoothly, startup is about 1 second faster and memory use is lower.
 

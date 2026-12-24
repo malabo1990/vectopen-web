@@ -22,6 +22,8 @@ Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres in
 - **Párrafos**: espacio antes y después, sangría, letra capital, listas con viñetas o números y tabuladores con relleno.
 - **Exportar**: nuevo formato `.vtp`; SVG, PDF y EPS se ven como en el lienzo, con efectos y degradados vectoriales.
 - **Efectos en grupos e imágenes**, y máscaras de *trazos* o de *relleno y trazos*.
+- **Acceso rápido (Smart)**: la tarjeta del clic derecho está reorganizada, una fila por grupo y sin repetidos, con operaciones booleanas para varios objetos.
+- **Contenedores**: separación, márgenes y tamaño se arrastran en el lienzo; panel compacto con iconos. **El texto puede ser una máscara**.
 - **Interfaz**: barra de pinceles, trabajos recientes con vista previa, panel de archivos compacto y reglas con contraste automático.
 - **Rendimiento**: 500 clones con efectos se mueven con fluidez, el arranque es alrededor de 1 segundo más rápido y se usa menos memoria.
 
