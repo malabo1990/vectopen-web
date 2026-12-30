@@ -14,6 +14,7 @@ The **keyboard panel** (keyboard button at the bottom-left in Smart) lists the c
 | Star | S |
 | Bézier | D |
 | Brush | B |
+| Smart Fill | K |
 | Text | T |
 | Paragraph text | P |
 | Artboard | A |

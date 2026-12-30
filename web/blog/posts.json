@@ -1,5 +1,19 @@
 [
   {
+    "slug": "2026-12-vectopen-0-3-3",
+    "title": "Vectopen 0.3.3: repeat, generate, smooth, fill and blend, without generative AI",
+    "date": "2026-12-30",
+    "summary": "Live repeats that update when you edit the original, 52 patterns and 29 procedural art generators, a fill that understands closed areas, tools that clean up shaky lines, blends with hundreds of steps and a 3D person to pose. All of it is geometry computed on your computer. Plus an honest list of what is still not right.",
+    "tags": [
+      "release",
+      "patterns",
+      "paths",
+      "3d",
+      "performance"
+    ],
+    "draft": false
+  },
+  {
     "slug": "2026-12-vectopen-0-3-2",
     "title": "Vectopen 0.3.2: text that follows your shapes, real paragraphs and exports that match the canvas",
     "date": "2026-12-24",

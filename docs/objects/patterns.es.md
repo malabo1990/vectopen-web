@@ -23,12 +23,26 @@ Otra miniatura lo cambia y **Quitar** devuelve el relleno anterior. Cada cambio 
 
 ## Biblioteca de serie
 
-| Categoría | Patrones |
-|---|---|
-| **Geométricos** | Rayas, rayas diagonales, puntos, cuadrícula, cuadros, zigzag, rombos, hexágonos, triángulos, ondas, tramado cruzado, círculos |
-| **Decorativos** | Estrellas, corazones, flores, hojas, escamas, confeti |
-| **Texturas** | Ruido, grano, papel, tela |
-| **Materiales** | Ladrillo, madera, piedra, baldosas |
+**52 patrones** en 9 categorías: geométricos, cuadrículas, cuadros, florales, ornamentales, teselaciones, decorativos, texturas y materiales. Los 25 últimos llegaron en la 0.3.3.
+
+**Colocación**: separación horizontal y vertical, filas o columnas desplazadas y simetría en espejo. **Veces a lo ancho / a lo alto** encaja repeticiones enteras en la figura.
+
+## Arte procedural
+
+La segunda pestaña del panel tiene **29 generadores** matemáticos, sin IA: semitonos, curvas de nivel, campo de flujo, Voronoi, op art, low poly, fractales y más. *Nuevo en la 0.3.3.*
+
+![Un campo de flujo y sus ajustes](https://malabo1990.github.io/vectopen-web/media/shots/033_procedural.webp)
+
+- Un clic llena la página o la figura seleccionada. Con una imagen seleccionada, usa sus luces y sombras.
+- Arrastra cualquier número y el dibujo cambia en vivo.
+- La **semilla** guarda el resultado: la misma semilla da siempre el mismo dibujo.
+- **Convertir en trazados** o **en imagen** cuando lo quieras fijo.
+
+## Patrones sobre fotos
+
+Selecciona una foto y elige un patrón. El patrón sigue la luz y los pliegues, y **la foto original no se modifica**. Puedes elegir el modo de fusión, el relieve y la zona: toda la foto, las luces, las sombras o un solo color (por ejemplo, una camiseta).
+
+![Una tela nueva en la foto de un sillón (foto: The Met, CC0)](https://malabo1990.github.io/vectopen-web/media/shots/033_photo.webp)
 
 ## Tus propios patrones
 

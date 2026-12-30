@@ -14,6 +14,7 @@ El **panel de teclado** (botón del teclado abajo a la izquierda en Smart) lista
 | Estrella | S |
 | Bézier | D |
 | Pincel | B |
+| Relleno inteligente | K |
 | Texto | T |
 | Texto de párrafo | P |
 | Mesa de trabajo | A |

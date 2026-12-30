@@ -37,6 +37,30 @@ With the node tool (double-click a path), the **Bézier and nodes** panel shows 
 
 The shortcuts are the same as in Inkscape.
 
+## Trim
+
+Removes the leftover pieces between crossings. The piece is marked in red: one click removes it, and dragging removes several. *New in 0.3.3.*
+
+![Eight circles, trimmed and then filled](https://malabo1990.github.io/vectopen-web/media/shots/033_trim.webp)
+
+Where: **Bézier & nodes** panel ▸ **Cut paths** ▸ **Trim**, or right-click ▸ **Trim paths**.
+
+## Smooth, simplify and offset
+
+In the **Path geometry** section of the Bézier panel, with a preview before you apply. *New in 0.3.3.*
+
+![The same whale before and after smoothing](https://malabo1990.github.io/vectopen-web/media/shots/033_smooth.webp)
+
+| Action | What it does |
+|---|---|
+| **Smooth** | Removes the shake from a line and leaves a clean curve with few nodes. Works on brush strokes too. Ends and clear corners stay put |
+| **Simplify** | Removes extra nodes without moving away from the shape more than you allow |
+| **Offset Path** | Creates a parallel outline, inwards or outwards, with round, mitred or bevelled joins. It can stay **live**, following the shape |
+
+## Smart joining
+
+Optional and off by default (Bézier and Brush panels). When you release the pen or the brush, it cuts the excess at the crossing and joins nearby ends. The first Ctrl+Z brings the stroke back exactly as you drew it. *New in 0.3.3.*
+
 ## Outline stroke
 
 Right-click ▸ **Outline stroke**: the stroke becomes a **filled shape** with the stroke colour (the fill, if any, goes in a separate shape, both in a group). Useful before cutting, for laser cutters and plotters, or to scale a stroke as a shape.

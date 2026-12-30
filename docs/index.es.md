@@ -4,19 +4,33 @@
 
 Este es el **manual de usuario**: cómo instalar Vectopen, cómo son las tres interfaces, qué hace cada herramienta y panel, y cómo guardar, exportar y automatizar tu trabajo.
 
-!!! info "Versión actual: 0.3.2"
-    Texto en curva, párrafos completos y exportación igual a la pantalla. Lo básico es estable y cada página sigue diciendo claramente cuando algo está incompleto. Si algo falla, cuéntalo en **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** o abre un issue en **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (el botón **Informar de un error** de Vectopen lo rellena por ti).
+!!! info "Versión actual: 0.3.3"
+    Repetir, arte procedural, relleno inteligente y líneas más limpias. Lo básico es estable y cada página sigue diciendo claramente cuando algo está incompleto. Si algo falla, cuéntalo en **[Reddit](https://www.reddit.com/r/Vectopen_editor/)**, **[Telegram](https://t.me/vectopen)** o abre un issue en **[GitHub](https://github.com/malabo1990/-Vectopen/issues)** (el botón **Informar de un error** de Vectopen lo rellena por ti).
 
 ## Por dónde empezar
 
 - **¿Eres nuevo?** [Instalación](getting-started/installation.md) → [Inicio rápido](getting-started/quick-start.md).
 - **¿Qué interfaz elegir?** [La interfaz](getting-started/interface.md) explica Smart, Modern y Pro.
 - **Dibujar:** [Herramientas](tools/index.md) — formas, trazados Bézier, edición de nodos, pincel y texto.
-- **Trabajar con objetos:** [Capas](objects/layers.md) · [Color y degradados](objects/color-gradients.md) · [Efectos, filtros y shaders](objects/effects-filters-shaders.md) · [Vectorizar e IA](objects/vectorize.md) · [Iluminación 2D](objects/lighting.md) · [Fusión](objects/blend.md) · [Maquetación](objects/layout.md)
+- **Trabajar con objetos:** [Capas](objects/layers.md) · [Color y degradados](objects/color-gradients.md) · [Efectos, filtros y shaders](objects/effects-filters-shaders.md) · [Vectorizar e IA](objects/vectorize.md) · [Iluminación 2D](objects/lighting.md) · [Repetir](objects/repeat.md) · [Patrones y arte procedural](objects/patterns.md) · [Fusión](objects/blend.md) · [Persona 3D](objects/person-3d.md) · [Maquetación](objects/layout.md)
 - **Automatizar:** [Scripts y complementos](automation/scripts-addons.md) · [Servidor MCP (IA)](integrations/mcp-server.md)
 - **Archivos:** [Formato de proyecto](files/project-format.md) · [Exportar e importar](files/export-import.md)
 
-## Novedades de la 0.3.2
+## Novedades de la 0.3.3
+
+- **[Repetir](objects/repeat.md)**: copias vivas en cuadrícula, en círculo, en espejo, por un trazado o dispersas. Edita el original y cambian todas.
+- **[Patrones y arte procedural](objects/patterns.md)**: 52 patrones y 29 generadores matemáticos, sin IA. Los patrones funcionan también sobre fotos.
+- **[Relleno inteligente](tools/smart-fill.md)** (tecla K): pinta cualquier zona cerrada por líneas; el color las sigue cuando las mueves.
+- **[Trazados](tools/path-editing.md)**: recortar, suavizar, simplificar, desplazar y unión inteligente.
+- **[Fusión](objects/blend.md)**: hasta 500 pasos en un solo objeto.
+- **[Persona 3D](objects/person-3d.md)**: una figura humana ajustable, y cualquier vista 3D convertida en contornos vectoriales.
+- **Interfaz**: paneles más compactos y cambio de idioma sin reiniciar, con unos 850 textos traducidos que faltaban.
+- **Rendimiento**: los dibujos con miles de piezas gastan mucha menos memoria y el zoom ya no para la ventana.
+- **Arreglado**: el texto en curva ya no pierde letras como «B», «8» o «ç».
+
+Lee el artículo completo en el [blog](https://malabo1990.github.io/vectopen-web/blog/post.html?p=2026-12-vectopen-0-3-3), o las notas en **[GitHub](https://github.com/malabo1990/-Vectopen/releases/tag/v0.3.3)**.
+
+## Antes: 0.3.2
 
 - **Texto en curva**: funciona sobre trazados Bézier, pinceles y figuras, y sigue siendo editable. Admite a la vez patrón, trazo, efectos, filtros, máscara y fusión 3D, con guías de inicio (verde) y final (rojo).
 - **Párrafos**: espacio antes y después, sangría, letra capital, listas con viñetas o números y tabuladores con relleno.

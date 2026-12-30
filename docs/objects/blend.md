@@ -25,6 +25,12 @@ Selecting a blend opens its panel:
 
 A blend is **non-destructive**: change one end (shape, colour, position) and the steps are recalculated.
 
+## Hundreds of steps
+
+Since 0.3.3 a blend can have up to **500 steps** and still be a single object: the graphics card draws it, and the steps follow the shapes while you drag them. Texts, groups, 3D models and brush strokes still use one shape per step and are slower.
+
+![A blend with hundreds of steps](https://malabo1990.github.io/vectopen-web/media/shots/033_blend.webp)
+
 ## What can be blended
 
 - Shapes (rectangles, ellipses, polygons, stars…).

@@ -60,7 +60,10 @@ plugins:
             Settings: Configuración
             "Path Editing: Knife, Scissors & Eraser": "Edición de trazados: cuchillo, tijeras y borrador"
             Shape Effects: Efectos de forma
-            Patterns: Patrones
+            Patterns & Procedural Art: Patrones y arte procedural
+            Repeat: Repetir
+            Smart Fill: Relleno inteligente
+            3D Person & Outlines: Persona 3D y contornos
             Printing: Imprimir
             Large Documents & Performance: Documentos grandes y rendimiento
             Tools: Herramientas
@@ -125,6 +128,7 @@ nav:
       - Shapes: tools/shapes.md
       - Pen, Bézier & Nodes: tools/pen-bezier.md
       - "Path Editing: Knife, Scissors & Eraser": tools/path-editing.md
+      - Smart Fill: tools/smart-fill.md
       - Text: tools/text.md
       - Brush: tools/brush.md
       - Hand & Navigation: tools/hand-navigation.md
@@ -133,10 +137,12 @@ nav:
       - Colour & Gradients: objects/color-gradients.md
       - Effects, Filters & Shaders: objects/effects-filters-shaders.md
       - Shape Effects: objects/shape-effects.md
-      - Patterns: objects/patterns.md
+      - Repeat: objects/repeat.md
+      - Patterns & Procedural Art: objects/patterns.md
       - Vectorize & AI: objects/vectorize.md
       - 2D Lighting: objects/lighting.md
       - Blend: objects/blend.md
+      - 3D Person & Outlines: objects/person-3d.md
       - "Layout: Tables, Containers & Components": objects/layout.md
   - Automation:
       - Scripts & Add-ons: automation/scripts-addons.md

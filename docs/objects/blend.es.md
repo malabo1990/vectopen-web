@@ -25,6 +25,12 @@ Al seleccionar una fusión se abre su panel:
 
 La fusión **no es destructiva**: si cambias un extremo (forma, color, posición), los pasos se recalculan solos.
 
+## Cientos de pasos
+
+Desde la 0.3.3 una fusión puede tener hasta **500 pasos** y seguir siendo un solo objeto: la dibuja la tarjeta gráfica y los pasos siguen a las figuras mientras las arrastras. Los textos, grupos, modelos 3D y trazos de pincel siguen usando una figura por paso y van más despacio.
+
+![Una fusión de cientos de pasos](https://malabo1990.github.io/vectopen-web/media/shots/033_blend.webp)
+
 ## Qué se puede fusionar
 
 - Figuras (rectángulos, elipses, polígonos, estrellas…).

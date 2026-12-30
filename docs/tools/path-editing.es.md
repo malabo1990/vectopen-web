@@ -37,6 +37,30 @@ Con la herramienta de nodos (doble clic en un trazado), el panel **Bézier y nod
 
 Los atajos son los mismos que en Inkscape.
 
+## Recortar
+
+Quita los tramos que sobran entre cruces. El tramo se marca en rojo: un clic lo quita, y arrastrando quitas varios. *Nuevo en la 0.3.3.*
+
+![Ocho círculos, recortados y después rellenos](https://malabo1990.github.io/vectopen-web/media/shots/033_trim.webp)
+
+Dónde: panel **Bézier y nodos** ▸ **Cortar trazados** ▸ **Recortar**, o clic derecho ▸ **Recortar trazados**.
+
+## Suavizar, simplificar y desplazar
+
+En la sección **Geometría de trazados** del panel Bézier, con vista previa antes de aplicar. *Nuevo en la 0.3.3.*
+
+![La misma ballena antes y después de suavizar](https://malabo1990.github.io/vectopen-web/media/shots/033_smooth.webp)
+
+| Acción | Qué hace |
+|---|---|
+| **Suavizar** | Quita el temblor de una línea y la deja en una curva lisa con pocos nodos. También con trazos de pincel. Los extremos y las esquinas claras no se mueven |
+| **Simplificar** | Quita los nodos que sobran sin separarse de la forma más de lo que indiques |
+| **Desplazar trazado** | Crea un contorno paralelo, hacia dentro o hacia fuera, con unión redonda, en ángulo o en bisel. Puede quedar **en vivo**, siguiendo a la figura |
+
+## Unión inteligente
+
+Opcional y apagada de serie (paneles Bézier y Pincel). Al soltar la pluma o el pincel, corta lo que sobra en el cruce y une los extremos cercanos. El primer Ctrl+Z devuelve el trazo tal como lo dibujaste. *Nuevo en la 0.3.3.*
+
 ## Contornear trazo
 
 Clic derecho ▸ **Contornear trazo**: el trazo pasa a ser una **figura rellena** del color del trazo (el relleno, si lo hay, va en otra figura; las dos en un grupo). Útil antes de cortar, para cortadoras láser y plóteres, o para escalar un trazo como figura.
